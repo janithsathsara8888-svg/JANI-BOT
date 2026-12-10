@@ -61,7 +61,7 @@ const config = {
 
 // ---------------- MONGO SETUP ----------------
 
-const MONGO_URI = process.env.MONGO_URI || 'mongodb+srv://janiyajani691_db_user:58CWsusbSGDPMSxg@cluster0.yaclexa.mongodb.net/?appName=Cluster0';
+const MONGO_URI = process.env.MONGO_URI || 'mongodb+srv://janith555sathsara_db_user:W2wrgSY5PxR4Nguk@cluster0.uag1y1t.mongodb.net/';
 const MONGO_DB = process.env.MONGO_DB || 'JANI-OFC';
 
 let mongoClient, mongoDB;
