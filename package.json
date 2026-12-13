@@ -1,51 +1,32 @@
 {
-  "name": "queen-v3.0.0",
-  "version": "1.0.0",
-  "description": "WhatsApp Bot with Multi-Number Support",
-  "main": "index.js",
+  "name": "tervux-mini-bot",
+  "version": "2.0.0",
+  "description": "Self-hosted WhatsApp Bot powered by Tervux",
+  "main": "server.js",
+  "type": "module",
   "scripts": {
-    "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "dependencies": {
-    "baileys": "npm:baileyz",
-    "express": "^4.18.2",
-    "puppeteer": "^23.0.0",
-    "form-data": "^4.0.0",
-    "fs-extra": "^11.2.0",
-    "sqlite3": "^5.1.7",    
-    "pino": "^8.17.0",
-    "movanest": "^1.1.6",
-    "jimp": "0.16.13",
-    "mongoose": "^8.0.0",
-    "moment-timezone": "^0.5.43",
-    "axios": "^1.6.0",
-    "yt-search": "^2.10.3",
-    "@bochilteam/scraper": "^4.2.4",
-    "google-it": "^1.6.4",
-    "g-i-s": "^2.1.6",
-    "wikipedia": "^2.1.2",
-    "google-tts-api": "^2.0.2",
-    "qrcode-terminal": "^0.12.0",
-    "node-fetch": "^2.7.0",
-    "node-cache": "^5.1.2",
-    "file-type": "^16.5.4",
-    "wa-sticker-formatter": "^4.4.4",
-    "node-gtts": "^2.0.2",
-    "qrcode": "^1.5.3",
-    "fluent-ffmpeg": "^2.1.2",
-    "ffmpeg-static": "^5.2.0"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --ignore auth_info/ --ignore sessions/ --expose-gc server.js",
+    "start": "node --expose-gc --max-old-space-size=460 server.js"
   },
   "engines": {
-    "node": "20.x"
+    "node": ">=20.0.0"
   },
-  "keywords": [
-    "whatsapp",
-    "bot",
-    "multi-device",
-    "baileys",
-    "pake-md"
-  ],
-  "author": "sanu-owner",
-  "license": "MIT"
+  "author": "Nyaganya Malima Nyaganya",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "openai": "^6.21.0",
+    "pino": "^10.3.0",
+    "socket.io": "^4.8.3",
+    "yt-search": "^2.13.1",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
 }
